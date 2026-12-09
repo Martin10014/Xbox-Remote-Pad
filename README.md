@@ -8,9 +8,9 @@ Use your Windows PC’s keyboard and mouse as an Xbox controller while playing y
 
 ## Getting started
 
-1. Download and run **Xbox-Remote-Pad-Setup-1.0.0-x64.exe** on 64-bit Windows 10 or 11. Setup requires administrator access and installs the signed ViGEmBus driver if it is missing. This release requires .NET Framework 4.8 or newer.
+1. Download and run **Xbox-Remote-Pad-Setup-1.0.1-x64.exe** on 64-bit Windows 10 or 11. Setup requires administrator access and installs the signed ViGEmBus driver if it is missing. This release requires .NET Framework 4.8 or newer.
 2. Open **Xbox Remote Pad** from the Start menu, then start or resume your console stream in the Xbox PC app.
-3. Focus the stream and press **F8** to capture your keyboard and mouse. Press **Esc** or **F8** to release them. Switching windows also releases capture.
+3. Focus the stream and press **F8** to capture your keyboard and mouse. Press **Esc** or **F8** to release them. The Windows cursor is hidden during capture. Switching windows also releases capture and restores the cursor.
 
 | Controller input | Default |
 | --- | --- |
